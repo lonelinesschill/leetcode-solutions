@@ -28,5 +28,5 @@ leetcode-java/
 
 | № | Название задачи | Сложность | Решение | Time | Space |
 | :-: | :--- | :---: | :---: | :---: | :---: |
-| 0001 | [Two Sum](https://leetcode.comproblems/two-sum/) | 🟢 Easy | [Solution.java](./0001-two-sum/Solution.java) | `O(n)` | `O(n)` |
+| 0001 | [Two Sum](https://leetcode.comproblems/two-sum/) | 🟢 Easy | [Solution.java](./0001-two-sum/Solution.java) |
 
