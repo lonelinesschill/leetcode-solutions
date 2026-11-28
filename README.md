@@ -1,5 +1,8 @@
 # leetcode-solutions
-![Java Banner](./banner.jpg)
+<p align="center">
+  <img src="./banner.jpg" alt="Java Banner" width="500">
+</p>
+
 
 
 
