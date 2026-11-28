@@ -13,6 +13,8 @@
 
 | № | Задача | Сложность | Решение |
 | :-: | :--- | :---: | :---: |
-| 0001 | [Two Sum](https://leetcode.com) | 🟢 Easy | [Solution.java](./0001-two-sum/Solution.java) |
+| 0001 | [Two Sum](https://leetcode.com/problems/two-sum/description/) | 🟢 Easy | [Код](./solutions/0001.java) |
+| 0002 | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | 🟡 Medium | [Код](./solutions/0002.java) |
+
 
 
