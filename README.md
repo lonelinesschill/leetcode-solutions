@@ -26,7 +26,7 @@ leetcode-java/
 
 ## 📝 Список решённых задач
 
-| № | Название задачи | Сложность | Решение | Time | Space |
+| № | Название задачи | Сложность | Решение |
 | :-: | :--- | :---: | :---: | :---: | :---: |
 | 0001 | [Two Sum](https://leetcode.comproblems/two-sum/) | 🟢 Easy | [Solution.java](./0001-two-sum/Solution.java) |
 
