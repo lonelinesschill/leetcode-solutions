@@ -24,17 +24,17 @@
 | № | Задача | Сложность | Решение |
 | :-: | :--- | :---: | :---: |
 | **0001** | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | [📄 0001.java](./solutions/0001.java) |
-| **0002** | [Add Two Numbers](https://leetcode.comproblems/add-two-numbers/) | 🟡 Medium | [📄 0002.java](./solutions/0002.java) |
+| **0002** | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | 🟡 Medium | [📄 0002.java](./solutions/0002.java) |
 | **0003** | [Longest Substring Without Repeating Characters](https://leetcode.comproblems/longest-substring-without-repeating-characters/) | 🟡 Medium | [📄 0003.java](./solutions/0003.java) |
-| **0004** | [Median of Two Sorted Arrays](https://leetcode.comproblems/median-of-two-sorted-arrays/) | 🔴 Hard | [📄 0004.java](./solutions/0004.java) |
-| **0005** | [Longest Palindromic Substring](https://leetcode.comproblems/longest-palindromic-substring/) | 🟡 Medium | [📄 0005.java](./solutions/0005.java) |
-| **0006** | [Zigzag Conversion](https://leetcode.comproblems/zigzag-conversion/) | 🟡 Medium | [📄 0006.java](./solutions/0006.java) |
-| **0007** | [Reverse Integer](https://leetcode.comproblems/reverse-integer/) | 🟡 Medium | [📄 0007.java](./solutions/0007.java) |
-| **0008** | [String to Integer (atoi)](https://leetcode.comproblems/string-to-integer-atoi/) | 🟡 Medium | [📄 0008.java](./solutions/0008.java) |
-| **0009** | [Palindrome Number](https://leetcode.comproblems/palindrome-number/) | 🟢 Easy | [📄 0009.java](./solutions/0009.java) |
-| **0010** | [Regular Expression Matching](https://leetcode.comproblems/regular-expression-matching/) | 🔴 Hard | [📄 0010.java](./solutions/0010.java) |
-| **0011** | [Container With Most Water](https://leetcode.comproblems/container-with-most-water/) | 🟡 Medium | [📄 0011.java](./solutions/0011.java) |
-| **0012** | [Integer to Roman](https://leetcode.comproblems/integer-to-roman/) | 🟡 Medium | [📄 0012.java](./solutions/0012.java) |
-| **0013** | [Roman to Integer](https://leetcode.comproblems/roman-to-integer/) | 🟢 Easy | [📄 0013.java](./solutions/0013.java) |
-| **0014** | [Longest Common Prefix](https://leetcode.comproblems/longest-common-prefix/) | 🟢 Easy | [📄 0014.java](./solutions/0014.java) |
-| **0015** | [3Sum](https://leetcode.comproblems/3sum/) | 🟡 Medium | [📄 0015.java](./solutions/0015.java) |
+| **0004** | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | 🔴 Hard | [📄 0004.java](./solutions/0004.java) |
+| **0005** | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | 🟡 Medium | [📄 0005.java](./solutions/0005.java) |
+| **0006** | [Zigzag Conversion](https://leetcode.com/problems/zigzag-conversion/) | 🟡 Medium | [📄 0006.java](./solutions/0006.java) |
+| **0007** | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | 🟡 Medium | [📄 0007.java](./solutions/0007.java) |
+| **0008** | [String to Integer (atoi)](https://leetcode.com/problems/string-to-integer-atoi/) | 🟡 Medium | [📄 0008.java](./solutions/0008.java) |
+| **0009** | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | 🟢 Easy | [📄 0009.java](./solutions/0009.java) |
+| **0010** | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | 🔴 Hard | [📄 0010.java](./solutions/0010.java) |
+| **0011** | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | 🟡 Medium | [📄 0011.java](./solutions/0011.java) |
+| **0012** | [Integer to Roman](https://leetcode.com/problems/integer-to-roman/) | 🟡 Medium | [📄 0012.java](./solutions/0012.java) |
+| **0013** | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | 🟢 Easy | [📄 0013.java](./solutions/0013.java) |
+| **0014** | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | 🟢 Easy | [📄 0014.java](./solutions/0014.java) |
+| **0015** | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 Medium | [📄 0015.java](./solutions/0015.java) |
