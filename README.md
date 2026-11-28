@@ -1,5 +1,6 @@
 # leetcode-solutions
-![Java Banner](./banner.png)
+![Java Banner](./banner.jpg)
+
 
 
 # ☕ LeetCode Java
