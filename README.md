@@ -23,7 +23,7 @@
 
 | № | Задача | Сложность | Решение |
 | :-: | :--- | :---: | :---: |
-| **0001** | [Two Sum](https://leetcode.comproblems/two-sum/) | 🟢 Easy | [📄 0001.java](./solutions/0001.java) |
+| **0001** | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | [📄 0001.java](./solutions/0001.java) |
 | **0002** | [Add Two Numbers](https://leetcode.comproblems/add-two-numbers/) | 🟡 Medium | [📄 0002.java](./solutions/0002.java) |
 | **0003** | [Longest Substring Without Repeating Characters](https://leetcode.comproblems/longest-substring-without-repeating-characters/) | 🟡 Medium | [📄 0003.java](./solutions/0003.java) |
 | **0004** | [Median of Two Sorted Arrays](https://leetcode.comproblems/median-of-two-sorted-arrays/) | 🔴 Hard | [📄 0004.java](./solutions/0004.java) |
