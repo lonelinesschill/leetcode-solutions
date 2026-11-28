@@ -17,8 +17,8 @@
 
 ### 📋 Решённые задачи
 
-<details>
-<summary><b>📁 Задачи 0001 — 0010</b> &nbsp;(🟢 2 • 🟡 6 • 🔴 2)</summary>
+<details open>
+<summary><b>📂 Задачи 0001 — 0100</b> &nbsp;(Решено: 15 / 100)</summary>
 <br>
 
 | № | Задача | Сложность | Решение |
@@ -33,19 +33,8 @@
 | **0008** | [String to Integer (atoi)](https://leetcode.comproblems/string-to-integer-atoi/) | 🟡 Medium | [📄 0008.java](./solutions/0008.java) |
 | **0009** | [Palindrome Number](https://leetcode.comproblems/palindrome-number/) | 🟢 Easy | [📄 0009.java](./solutions/0009.java) |
 | **0010** | [Regular Expression Matching](https://leetcode.comproblems/regular-expression-matching/) | 🔴 Hard | [📄 0010.java](./solutions/0010.java) |
-
-</details>
-
-<details open>
-<summary><b>📂 Задачи 0011 — 0020</b> &nbsp;(🟢 2 • 🟡 3 • 🔴 0)</summary>
-<br>
-
-| № | Задача | Сложность | Решение |
-| :-: | :--- | :---: | :---: |
 | **0011** | [Container With Most Water](https://leetcode.comproblems/container-with-most-water/) | 🟡 Medium | [📄 0011.java](./solutions/0011.java) |
 | **0012** | [Integer to Roman](https://leetcode.comproblems/integer-to-roman/) | 🟡 Medium | [📄 0012.java](./solutions/0012.java) |
 | **0013** | [Roman to Integer](https://leetcode.comproblems/roman-to-integer/) | 🟢 Easy | [📄 0013.java](./solutions/0013.java) |
 | **0014** | [Longest Common Prefix](https://leetcode.comproblems/longest-common-prefix/) | 🟢 Easy | [📄 0014.java](./solutions/0014.java) |
 | **0015** | [3Sum](https://leetcode.comproblems/3sum/) | 🟡 Medium | [📄 0015.java](./solutions/0015.java) |
-
-</details>
