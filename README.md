@@ -3,30 +3,16 @@
 
 # ☕ LeetCode Solutions in Java
 
-Мои решения алгоритмических задач и структур данных с платформы LeetCode на языке Java.
+Здесь собраны мои решения алгоритмических задач с платформы [LeetCode](https://leetcode.com).
 
-* **Язык:** Java 17+
-* **Платформа:** [LeetCode](https://leetcode.com)
+* **Язык:** Java
 * **Решено задач:** 1
 
 ---
 
-## 📁 Структура репозитория
+## 📝 Список задач
 
-```text
-leetcode-java/
-├── banner.png           # Баннер для шапки
-├── 0001-two-sum/
-│   ├── README.md        # Условие задачи и разбор
-│   └── Solution.java    # Код решения
-└── README.md            # Главная страница
-```
-
----
-
-## 📝 Список решённых задач
-
-| № | Название задачи | Сложность | Решение |
-| :-: | :--- | :---: | :---: | :---: | :---: |
-| 0001 | [Two Sum](https://leetcode.comproblems/two-sum/) | 🟢 Easy | [Solution.java](./0001-two-sum/Solution.java) |
+| № | Задача | Сложность | Решение |
+| :-: | :--- | :---: | :---: |
+| 0001 | [Two Sum](https://leetcode.comproblems/two-sum/) | 🟢 Easy | [Открыть код](./0001-two-sum/Solution.java) |
 
