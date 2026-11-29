@@ -38,3 +38,19 @@
 | **0013** | [Roman to Integer](https://leetcode.com/problems/roman-to-integer/) | 🟢 Easy | [📄 0013.java](./solutions/0013.java) |
 | **0014** | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | 🟢 Easy | [📄 0014.java](./solutions/0014.java) |
 | **0015** | [3Sum](https://leetcode.com/problems/3sum/) | 🟡 Medium | [📄 0015.java](./solutions/0015.java) |
+| **0016** | [3Sum Closest ](https://leetcode.com/problems/3sum-closest/) | 🟡 Medium | [📄 0016.java](./solutions/0016.java) |
+| **0017** | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/) | 🟡 Medium | [📄 0017.java](./solutions/0017.java) |
+| **0018** | [4Sum](https://leetcode.com/problems/4sum/) | 🟡 Medium | [📄 0018.java](./solutions/0018.java) |
+| **0019** | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | 🟡 Medium | [📄 0019.java](./solutions/0019.java) |
+| **0020** | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | 🟢 Easy | [📄 0020.java](./solutions/0020.java) |
+| **0021** | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | 🟢 Easy | [📄 0021.java](./solutions/0021.java) |
+| **0022** | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | 🟡 Medium | [📄 0022.java](./solutions/0022.java) |
+| **0023** | [Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/) | 🔴 Hard | [📄 0023.java](./solutions/0023.java) |
+| **0024** | [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/) | 🟡 Medium | [📄 0024.java](./solutions/0024.java) |
+| **0025** | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | 🔴 Hard | [📄 0025.java](./solutions/0025.java) |
+| **0026** | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | 🟢 Easy | [📄 0026.java](./solutions/0026.java) |
+| **0027** | [Remove Element](https://leetcode.com/problems/remove-element/) | 🟢 Easy | [📄 0027.java](./solutions/0027.java) |
+| **0028** | [Find the Index of the First Occurrence in a String](https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/) | 🟢 Easy | [📄 0028.java](./solutions/0028.java) |
+| **0029** | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | 🟡 Medium | [📄 0029.java](./solutions/0029.java) |
+| **0030** | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | 🔴 Hard | [📄 0030.java](./solutions/0030.java) |
+| **0031** | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 Medium | [📄 0031.java](./solutions/0031.java) |
