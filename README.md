@@ -4,10 +4,10 @@
   <p>Коллекция моих решений алгоритмических задач и структур данных с платформы <a href="https://leetcode.com">LeetCode</a>.</p>
 
   <p>
-    <code>🟢 Easy: 4</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 9</code> &nbsp;•&nbsp;
-    <code>🔴 Hard: 2</code> &nbsp;•&nbsp;
-    <code>🏆 Всего: 15</code>
+    <code>🟢 Easy: 9</code> &nbsp;•&nbsp;
+    <code>🟡 Medium: 17</code> &nbsp;•&nbsp;
+    <code>🔴 Hard: 5</code> &nbsp;•&nbsp;
+    <code>🏆 Всего: 31</code>
   </p>
 
  
@@ -18,7 +18,7 @@
 ### 📋 Решённые задачи
 
 <details open>
-<summary><b>📂 Задачи 0001 — 0100</b> &nbsp;(Решено: 15 / 100)</summary>
+<summary><b>📂 Задачи 0001 — 0100</b> &nbsp;(Решено: 31 / 100)</summary>
 <br>
 
 | № | Задача | Сложность | Решение |
