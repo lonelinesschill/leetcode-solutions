@@ -4,10 +4,10 @@
   <p>Коллекция моих решений алгоритмических задач и структур данных с платформы <a href="https://leetcode.com">LeetCode</a>.</p>
 
   <p>
-    <code>🟢 Easy: 9</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 17</code> &nbsp;•&nbsp;
-    <code>🔴 Hard: 5</code> &nbsp;•&nbsp;
-    <code>🏆 Всего: 31</code>
+    <code>🟢 Easy: 10</code> &nbsp;•&nbsp;
+    <code>🟡 Medium: 30</code> &nbsp;•&nbsp;
+    <code>🔴 Hard: 11</code> &nbsp;•&nbsp;
+    <code>🏆 Всего: 51</code>
   </p>
 
  
@@ -17,8 +17,8 @@
 
 ### 📋 Решённые задачи
 
-<details open>
-<summary><b>📂 Задачи 0001 — 0100</b> &nbsp;(Решено: 31 / 100)</summary>
+<details close>
+<summary><b>📂 Задачи 0001 — 0100</b> &nbsp;(Решено: 51 / 100)</summary>
 <br>
 
 | № | Задача | Сложность | Решение |
@@ -54,3 +54,24 @@
 | **0029** | [Divide Two Integers](https://leetcode.com/problems/divide-two-integers/) | 🟡 Medium | [📄 0029.java](./solutions/0029.java) |
 | **0030** | [Substring with Concatenation of All Words](https://leetcode.com/problems/substring-with-concatenation-of-all-words/) | 🔴 Hard | [📄 0030.java](./solutions/0030.java) |
 | **0031** | [Next Permutation](https://leetcode.com/problems/next-permutation/) | 🟡 Medium | [📄 0031.java](./solutions/0031.java) |
+| **0032** | [Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/description/) | 🔴 Hard | [📄 0032.java](./solutions/0032.java) |
+| **0033** | [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/) | 🟡 Medium | [📄 0033.java](./solutions/0033.java) |
+| **0034** | [Find First and Last Position of Element in Sorted Array](https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array/) | 🟡 Medium | [📄 0034.java](./solutions/0034.java) |
+| **0035** | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | 🟢 Easy | [📄 0035.java](./solutions/0035.java) |
+| **0036** | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/) | 🟡 Medium | [📄 0036.java](./solutions/0036.java) |
+| **0037** | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | 🔴 Hard | [📄 0037.java](./solutions/0037.java) |
+| **0038** | [Count and Say](https://leetcode.com/problems/count-and-say/) | 🟡 Medium | [📄 0038.java](./solutions/0038.java) |
+| **0039** | [Combination Sum](https://leetcode.com/problems/combination-sum/) | 🟡 Medium | [📄 0039.java](./solutions/0039.java) |
+| **0040** | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | 🟡 Medium | [📄 0040.java](./solutions/0040.java) |
+| **0041** | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | 🔴 Hard | [📄 0041.java](./solutions/0041.java) |
+| **0042** | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | 🔴 Hard | [📄 0042.java](./solutions/0042.java) |
+| **0043** | [Multiply Strings](https://leetcode.com/problems/multiply-strings/) | 🟡 Medium | [📄 0043.java](./solutions/0043.java) |
+| **0044** | [Wildcard Matching](https://leetcode.com/problems/wildcard-matching/) | 🔴 Hard | [📄 0044.java](./solutions/0044.java) |
+| **0045** | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | 🟡 Medium | [📄 0045.java](./solutions/0045.java) |
+| **0046** | [Permutations](https://leetcode.com/problems/permutations/) | 🟡 Medium | [📄 0046.java](./solutions/0046.java) |
+| **0047** | [Permutations II](https://leetcode.com/problems/permutations-ii/) | 🟡 Medium | [📄 0047.java](./solutions/0047.java) |
+| **0048** | [Rotate Image](https://leetcode.com/problems/rotate-image/) | 🟡 Medium | [📄 0048.java](./solutions/0048.java) |
+| **0049** | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium | [📄 0049.java](./solutions/0049.java) |
+| **0050** | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | 🟡 Medium | [📄 0050.java](./solutions/0050.java) |
+| **0051** | [N-Queens](https://leetcode.com/problems/n-queens/) | 🔴 Hard | [📄 0051.java](./solutions/0051.java) |
+
