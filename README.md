@@ -1,13 +1,13 @@
 <div align="center">
   <img src="./.github/banner.jpg" alt="Java Logo" width="140" />
   <h1>☕ LeetCode Solutions • Java</h1>
-  <p>Коллекция моих решений алгоритмических задач и структур данных с платформы <a href="https://leetcode.com">LeetCode</a>.</p>
+  <p>A collection of my solutions to algorithmic problems and data structure tasks from the platform <a href="https://leetcode.com">LeetCode</a>.</p>
 
   <p>
     <code>🟢 Easy: 10</code> &nbsp;•&nbsp;
     <code>🟡 Medium: 30</code> &nbsp;•&nbsp;
     <code>🔴 Hard: 11</code> &nbsp;•&nbsp;
-    <code>🏆 Всего: 51</code>
+    <code>🏆 Total: 51</code>
   </p>
 
  
@@ -15,13 +15,13 @@
 
 ---
 
-### 📋 Решённые задачи
+### 📋 Solved problems
 
 <details close>
-<summary><b>📂 Задачи 0001 — 0100</b> &nbsp;(Решено: 51 / 100)</summary>
+<summary><b>📂 Problems 0001 — 0100</b> &nbsp;(Solved: 51 / 100)</summary>
 <br>
 
-| № | Задача | Сложность | Решение |
+| № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
 | **0001** | [Two Sum](https://leetcode.com/problems/two-sum/) | 🟢 Easy | [📄 0001.java](./solutions/0001.java) |
 | **0002** | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/) | 🟡 Medium | [📄 0002.java](./solutions/0002.java) |
