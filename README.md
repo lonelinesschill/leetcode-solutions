@@ -4,10 +4,10 @@
   <p>A collection of my solutions to algorithmic problems and data structure tasks from the platform <a href="https://leetcode.com">LeetCode</a>.</p>
 
   <p>
-    <code>🟢 Easy: 10</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 30</code> &nbsp;•&nbsp;
-    <code>🔴 Hard: 11</code> &nbsp;•&nbsp;
-    <code>🏆 Total: 51</code>
+    <code>🟢 Easy: 11</code> &nbsp;•&nbsp;
+    <code>🟡 Medium: 37</code> &nbsp;•&nbsp;
+    <code>🔴 Hard: 13</code> &nbsp;•&nbsp;
+    <code>🏆 Total: 61</code>
   </p>
 
  
@@ -18,7 +18,7 @@
 ### 📋 Solved problems
 
 <details close>
-<summary><b>📂 Problems 0001 — 0100</b> &nbsp;(Solved: 51 / 100)</summary>
+<summary><b>📂 Problems 0001 — 0100</b> &nbsp;(Solved: 61 / 100)</summary>
 <br>
 
 | № | Problem | Difficulty | Solution |
@@ -74,4 +74,14 @@
 | **0049** | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | 🟡 Medium | [📄 0049.java](./solutions/0049.java) |
 | **0050** | [Pow(x, n)](https://leetcode.com/problems/powx-n/) | 🟡 Medium | [📄 0050.java](./solutions/0050.java) |
 | **0051** | [N-Queens](https://leetcode.com/problems/n-queens/) | 🔴 Hard | [📄 0051.java](./solutions/0051.java) |
+| **0052** | [N-Queens II](https://leetcode.com/problems/n-queens-ii/) | 🔴 Hard | [📄 0052.java](./solutions/0052.java) |
+| **0053** | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | 🟡 Medium | [📄 0053.java](./solutions/0053.java) |
+| **0054** | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium | [📄 0054.java](./solutions/0054.java) |
+| **0055** | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 Medium | [📄 0055.java](./solutions/0055.java) |
+| **0056** | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | 🟡 Medium | [📄 0056.java](./solutions/0056.java) |
+| **0057** | [Insert Interval](https://leetcode.com/problems/insert-interval/) | 🟡 Medium | [📄 0057.java](./solutions/0057.java) |
+| **0058** | [Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | 🟢 Easy| [📄 0058.java](./solutions/0058.java) |
+| **0059** | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | 🟡 Medium | [📄 0059.java](./solutions/0059.java) |
+| **0060** | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | 🔴 Hard | [📄 0060.java](./solutions/0060.java) |
+| **0061** | [Rotate List](https://leetcode.com/problems/rotate-list/) | 🟡 Medium | [📄 0061.java](./solutions/0061.java) |
 
