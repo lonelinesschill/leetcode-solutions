@@ -4,10 +4,10 @@
   <p>A collection of my solutions to algorithmic problems and data structure tasks from the platform <a href="https://leetcode.com">LeetCode</a>.</p>
 
   <p>
-    <code>🟢 Easy: 11</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 37</code> &nbsp;•&nbsp;
-    <code>🔴 Hard: 13</code> &nbsp;•&nbsp;
-    <code>🏆 Total: 61</code>
+    <code>🟢 Easy: 18</code> &nbsp;•&nbsp;
+    <code>🟡 Medium: 64</code> &nbsp;•&nbsp;
+    <code>🔴 Hard: 19</code> &nbsp;•&nbsp;
+    <code>🏆 Total: 101</code>
   </p>
 
  
@@ -18,7 +18,7 @@
 ### 📋 Solved problems
 
 <details close>
-<summary><b>📂 Problems 0001 — 0100</b> &nbsp;(Solved: 61 / 100)</summary>
+<summary><b>📂 Problems 0001 — 0100</b> &nbsp;(Solved: 100 / 100)</summary>
 <br>
 
 | № | Problem | Difficulty | Solution |
@@ -84,56 +84,54 @@
 | **0059** | [Spiral Matrix II](https://leetcode.com/problems/spiral-matrix-ii/) | 🟡 Medium | [📄 0059.java](./solutions/0059.java) |
 | **0060** | [Permutation Sequence](https://leetcode.com/problems/permutation-sequence/) | 🔴 Hard | [📄 0060.java](./solutions/0060.java) |
 | **0061** | [Rotate List](https://leetcode.com/problems/rotate-list/) | 🟡 Medium | [📄 0061.java](./solutions/0061.java) |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+| **0062** | [Unique Paths](https://leetcode.com/problems/unique-paths/description/) | 🟡 Medium | [📄 0062.java](./solutions/0062.java) |
+| **0063** | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/) | 🟡 Medium | [📄 0063.java](./solutions/0063.java) |
+| **0064** | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/) | 🟡 Medium | [📄 0064.java](./solutions/0064.java) |
+| **0065** | [Valid Number](https://leetcode.com/problems/valid-number/) | 🔴 Hard | [📄 0065.java](./solutions/0065.java) |
+| **0066** | [Plus One](https://leetcode.com/problems/plus-one/) |  🟢 Easy | [📄 0066.java](./solutions/0066.java) |
+| **0067** | [Add Binary](https://leetcode.com/problems/add-binary/) | 🟡 Medium | [📄 0067.java](./solutions/0067.java) |
+| **0068** | [Text Justification](https://leetcode.com/problems/text-justification/) | 🔴 Hard | [📄 0068.java](./solutions/0068.java) |
+| **0069** | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | 🟢 Easy | [📄 0069.java](./solutions/0069.java) |
+| **0070** | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/) | 🟢 Easy | [📄 0070.java](./solutions/0070.java) |
+| **0071** | [Simplify Path](https://leetcode.com/problems/simplify-path/) | 🟡 Medium | [📄 0071.java](./solutions/0071.java) |
+| **0072** | [Edit Distance](https://leetcode.com/problems/edit-distance/) | 🟡 Medium | [📄 0072.java](./solutions/0072.java) |
+| **0073** | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | 🟡 Medium | [📄 0073.java](./solutions/0073.java) |
+| **0074** | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | 🟡 Medium | [📄 0074.java](./solutions/0074.java) |
+| **0075** | [Sort Colors](https://leetcode.com/problems/sort-colors/) | 🟡 Medium | [📄 0075.java](./solutions/0075.java) |
+| **0076** | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/) | 🔴 Hard | [📄 0076.java](./solutions/0076.java) |
+| **0077** | [Combinations](https://leetcode.com/problems/combinations/) | 🟡 Medium | [📄 0077.java](./solutions/0077.java) |
+| **0078** | [Subsets](https://leetcode.com/problems/subsets/) | 🟡 Medium | [📄 0078.java](./solutions/0078.java) |
+| **0079** | [Word Search](https://leetcode.com/problems/word-search/) | 🟡 Medium | [📄 0079.java](./solutions/0079.java) |
+| **0080** | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | 🟡 Medium | [📄 0080.java](./solutions/0080.java) |
+| **0081** | [Search in Rotated Sorted Array II](https://leetcode.com/problems/search-in-rotated-sorted-array-ii/) | 🟡 Medium | [📄 0081.java](./solutions/0081.java) |
+| **0082** | [Remove Duplicates from Sorted List II](https://leetcode.com/problems/remove-duplicates-from-sorted-list-ii/) | 🟡 Medium | [📄 0082.java](./solutions/0082.java) |
+| **0083** | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | 🟢 Easy | [📄 0083.java](./solutions/0083.java) |
+| **0084** | [Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/) |  🔴 Hard | [📄 0084.java](./solutions/0084.java) |
+| **0085** | [Maximal Rectangle](https://leetcode.com/problems/maximal-rectangle/) | 🔴 Hard | [📄 0085.java](./solutions/0085.java) |
+| **0086** | [Partition List](https://leetcode.com/problems/partition-list/) | 🟡 Medium | [📄 0086.java](./solutions/0086.java) |
+| **0087** | [Scramble String](https://leetcode.com/problems/scramble-string/) | 🔴 Hard | [📄 0087.java](./solutions/0087.java) |
+| **0088** | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | 🟢 Easy | [📄 0088.java](./solutions/0088.java) |
+| **0089** | [Gray Code](https://leetcode.com/problems/gray-code/) | 🟡 Medium | [📄 0089.java](./solutions/0089.java) |
+| **0090** | [Subsets II](https://leetcode.com/problems/subsets-ii/) | 🟡 Medium | [📄 0090.java](./solutions/0090.java) |
+| **0091** | [Decode Ways](https://leetcode.com/problems/decode-ways/) | 🟡 Medium | [📄 0091.java](./solutions/0091.java) |
+| **0092** | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | 🟡 Medium | [📄 0092.java](./solutions/0092.java) |
+| **0093** | [Restore IP Addresses](https://leetcode.com/problems/restore-ip-addresses/) | 🟡 Medium | [📄 0093.java](./solutions/0093.java) |
+| **0094** | [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/) | 🟢 Easy | [📄 0094.java](./solutions/0094.java) |
+| **0095** | [Unique Binary Search Trees II](https://leetcode.com/problems/unique-binary-search-trees-ii/) | 🟡 Medium | [📄 0095.java](./solutions/0095.java) |
+| **0096** | [Unique Binary Search Trees](https://leetcode.com/problems/unique-binary-search-trees/) | 🟡 Medium | [📄 0096.java](./solutions/0096.java) |
+| **0097** | [Interleaving String](https://leetcode.com/problems/interleaving-string/) | 🟡 Medium | [📄 0097.java](./solutions/0097.java) |
+| **0098** | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/) | 🟡 Medium | [📄 0098.java](./solutions/0098.java) |
+| **0099** | [Recover Binary Search Tree](https://leetcode.com/problems/recover-binary-search-tree/) | 🟡 Medium | [📄 0099.java](./solutions/0099.java) |
+| **0100** | [Same Tree](https://leetcode.com/problems/same-tree/) | 🟢 Easy | [📄 0100.java](./solutions/0100.java) |
 
 </details>
 
 <details>
-<summary><b>📂 Problems 0101 — 0200</b> &nbsp;(Solved: 0 / 100)</summary>
+<summary><b>📂 Problems 0101 — 0200</b> &nbsp;(Solved: 1 / 100)</summary>
 <br>
-
+  
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
+| **0101** | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | 🟢 Easy | [📄 0101.java](./solutions/part2/0101.java) |
 
 </details>
