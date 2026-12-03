@@ -127,7 +127,13 @@
 
 
 
-<details close>
-<summary><b>📂 Problems 0101 — 0201</b> &nbsp;(Solved: 0 / 100)</summary>
+</details>
+
+<details>
+<summary><b>📂 Problems 0101 — 0200</b> &nbsp;(Solved: 0 / 100)</summary>
 <br>
 
+| № | Problem | Difficulty | Solution |
+| :-: | :--- | :---: | :---: |
+
+</details>
