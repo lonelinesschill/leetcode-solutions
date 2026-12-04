@@ -4,10 +4,10 @@
   <p>A collection of my solutions to algorithmic problems and data structure tasks from the platform <a href="https://leetcode.com">LeetCode</a>.</p>
 
   <p>
-    <code>🟢 Easy: 18</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 64</code> &nbsp;•&nbsp;
+    <code>🟢 Easy: 19</code> &nbsp;•&nbsp;
+    <code>🟡 Medium: 66</code> &nbsp;•&nbsp;
     <code>🔴 Hard: 19</code> &nbsp;•&nbsp;
-    <code>🏆 Total: 101</code>
+    <code>🏆 Total: 104</code>
   </p>
 
  
@@ -133,5 +133,8 @@
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
 | **0101** | [Symmetric Tree](https://leetcode.com/problems/symmetric-tree/) | 🟢 Easy | [📄 0101.java](./solutions/part2/0101.java) |
-
+| **0102** | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/) | 🟡 Medium | [📄 0102.java](./solutions/part2/0102.java) |
+| **0103** | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) |  🟡 Medium | [📄 0103.java](./solutions/part2/0103.java) |
+| **0104** | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | 🟢 Easy | [📄 0104.java](./solutions/part2/0104.java) |
+| **0105** | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/) | 🟡 Medium  | [📄 0105.java](./solutions/part2/0105.java) |
 </details>
