@@ -7,7 +7,7 @@
     <code>🟢 Easy: 19</code> &nbsp;•&nbsp;
     <code>🟡 Medium: 66</code> &nbsp;•&nbsp;
     <code>🔴 Hard: 19</code> &nbsp;•&nbsp;
-    <code>🏆 Total: 104</code>
+    <code>🏆 Total: 105</code>
   </p>
 
  
@@ -127,7 +127,7 @@
 </details>
 
 <details>
-<summary><b>📂 Problems 0101 — 0200</b> &nbsp;(Solved: 1 / 100)</summary>
+<summary><b>📂 Problems 0101 — 0200</b> &nbsp;(Solved: 5 / 100)</summary>
 <br>
   
 | № | Problem | Difficulty | Solution |
