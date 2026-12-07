@@ -5,9 +5,9 @@
 
   <p>
     <code>🟢 Easy: 19</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 66</code> &nbsp;•&nbsp;
+    <code>🟡 Medium: 67</code> &nbsp;•&nbsp;
     <code>🔴 Hard: 19</code> &nbsp;•&nbsp;
-    <code>🏆 Total: 105</code>
+    <code>🏆 Total: 106</code>
   </p>
 
  
