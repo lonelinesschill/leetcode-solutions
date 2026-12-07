@@ -137,4 +137,5 @@
 | **0103** | [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/) |  🟡 Medium | [📄 0103.java](./solutions/part2/0103.java) |
 | **0104** | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | 🟢 Easy | [📄 0104.java](./solutions/part2/0104.java) |
 | **0105** | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/) | 🟡 Medium  | [📄 0105.java](./solutions/part2/0105.java) |
+| **0106** | [Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | 🟡 Medium  | [📄 0106.java](./solutions/part2/0106.java) |
 </details>
