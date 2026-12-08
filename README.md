@@ -4,10 +4,10 @@
   <p>A collection of my solutions to algorithmic problems and data structure tasks from the platform <a href="https://leetcode.com">LeetCode</a>.</p>
 
   <p>
-    <code>🟢 Easy: 19</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 67</code> &nbsp;•&nbsp;
-    <code>🔴 Hard: 19</code> &nbsp;•&nbsp;
-    <code>🏆 Total: 106</code>
+    <code>🟢 Easy: 28</code> &nbsp;•&nbsp;
+    <code>🟡 Medium: 76</code> &nbsp;•&nbsp;
+    <code>🔴 Hard: 24</code> &nbsp;•&nbsp;
+    <code>🏆 Total: 128</code>
   </p>
 
  
@@ -127,7 +127,7 @@
 </details>
 
 <details>
-<summary><b>📂 Problems 0101 — 0200</b> &nbsp;(Solved: 6 / 100)</summary>
+<summary><b>📂 Problems 0101 — 0200</b> &nbsp;(Solved: 28 / 100)</summary>
 <br>
   
 | № | Problem | Difficulty | Solution |
@@ -138,4 +138,27 @@
 | **0104** | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | 🟢 Easy | [📄 0104.java](./solutions/part2/0104.java) |
 | **0105** | [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/description/) | 🟡 Medium  | [📄 0105.java](./solutions/part2/0105.java) |
 | **0106** | [Construct Binary Tree from Inorder and Postorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-inorder-and-postorder-traversal/) | 🟡 Medium  | [📄 0106.java](./solutions/part2/0106.java) |
+| **0107** | [Binary Tree Level Order Traversal II](https://leetcode.com/problems/binary-tree-level-order-traversal-ii/description/) | 🟡 Medium | [📄 0107.java](./solutions/part2/0107.java) |
+| **0108** | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/) | 🟢 Easy | [📄 0108.java](./solutions/part2/0108.java) |
+| **0109** | [ Convert Sorted List to Binary Search Tree](https://leetcode.com/problems/convert-sorted-list-to-binary-search-tree/) | 🟡 Medium | [📄 0109.java](./solutions/part2/0109.java) |
+| **0110** | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/) | 🟢 Easy | [📄 0110.java](./solutions/part2/0110.java) |
+| **0111** | [Minimum Depth of Binary Tree](https://leetcode.com/problems/minimum-depth-of-binary-tree/) | 🟢 Easy | [📄 0111.java](./solutions/part2/0111.java) |
+| **0112** | [Path Sum](https://leetcode.com/problems/path-sum/) | 🟢 Easy | [📄 0112.java](./solutions/part2/0112.java) |
+| **0113** | [Path Sum II](https://leetcode.com/problems/path-sum-ii/) | 🟡 Medium | [📄 0113.java](./solutions/part2/0113.java) |
+| **0114** | [Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/) | 🟡 Medium | [📄 0114.java](./solutions/part2/0114.java) |
+| **0115** | [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/) | 🔴 Hard | [📄 0115.java](./solutions/part2/0115.java) |
+| **0116** | [Populating Next Right Pointers in Each Node](https://leetcode.com/problems/populating-next-right-pointers-in-each-node/) | 🟡 Medium | [📄 0116.java](./solutions/part2/0116.java) |
+| **0117** | [Populating Next Right Pointers in Each Node II](https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii/) | 🟡 Medium | [📄 0117.java](./solutions/part2/0117.java) |
+| **0118** | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/) | 🟢 Easy | [📄 0118.java](./solutions/part2/0118.java) |
+| **0119** | [Pascal's Triangle II](https://leetcode.com/problems/pascals-triangle-ii/) | 🟢 Easy | [📄 0119.java](./solutions/part2/0119.java) |
+| **0120** | [Triangle](https://leetcode.com/problems/triangle/) | 🟡 Medium  | [📄 0120.java](./solutions/part2/0120.java) |
+| **0121** | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | 🟢 Easy | [📄 0121.java](./solutions/part2/0121.java) |
+| **0122** | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/) | 🟡 Medium | [📄 0122.java](./solutions/part2/0122.java) |
+| **0123** | [Best Time to Buy and Sell Stock III](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/) | 🔴 Hard | [📄 0123.java](./solutions/part2/0123.java) |
+| **0124** | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | 🔴 Hard | [📄 0124.java](./solutions/part2/0124.java) |
+| **0125** | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | 🟢 Easy | [📄 0125.java](./solutions/part2/0125.java) |
+| **0126** | [Word Ladder II](https://leetcode.com/problems/word-ladder-ii/) | 🔴 Hard | [📄 0126.java](./solutions/part2/0126.java) |
+| **0127** | [Word Ladder](https://leetcode.com/problems/word-ladder/) | 🔴 Hard | [📄 0127.java](./solutions/part2/0127.java) |
+| **0128** | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | 🟡 Medium | [📄 0128.java](./solutions/part2/0128.java) |
+
 </details>
