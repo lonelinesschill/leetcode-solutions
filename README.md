@@ -127,7 +127,7 @@
 </details>
 
 <details>
-<summary><b>📂 Problems 0101 — 0200</b> &nbsp;(Solved: 5 / 100)</summary>
+<summary><b>📂 Problems 0101 — 0200</b> &nbsp;(Solved: 6 / 100)</summary>
 <br>
   
 | № | Problem | Difficulty | Solution |
