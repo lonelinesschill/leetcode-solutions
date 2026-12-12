@@ -251,9 +251,8 @@
 | :-: | :--- | :---: | :---: |
 | Soon | Soon | Soon | Soon |
 
+</details>
 
-
-<details>
 
 <details close>
 <summary><b>📂 Problems 0401 — 0500</b> &nbsp;(Solved: 0 / 100)</summary>
@@ -262,9 +261,8 @@
 | :-: | :--- | :---: | :---: |
 | Soon | Soon | Soon | Soon |
 
+</details>
 
-
-<details>
 
 <details close>
 <summary><b>📂 Problems 0501 — 0600</b> &nbsp;(Solved: 0 / 100)</summary>
@@ -273,9 +271,8 @@
 | :-: | :--- | :---: | :---: |
 | Soon | Soon | Soon | Soon |
 
+</details>
 
-
-<details>
 
 <details close>
 <summary><b>📂 Problems 0601 — 0700</b> &nbsp;(Solved: 0 / 100)</summary>
@@ -283,10 +280,9 @@
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
 | Soon | Soon | Soon | Soon |
+  
+</details>
 
-
-
-<details>
 
 <details close>
 <summary><b>📂 Problems 0701 — 0800</b> &nbsp;(Solved: 0 / 100)</summary>
@@ -295,9 +291,7 @@
 | :-: | :--- | :---: | :---: |
 | Soon | Soon | Soon | Soon |
 
-
-
-<details>
+</details>
 
 <details close>
 <summary><b>📂 Problems 0801 — 0900</b> &nbsp;(Solved: 0 / 100)</summary>
@@ -305,10 +299,9 @@
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
 | Soon | Soon | Soon | Soon |
+  
+</details>
 
-
-
-<details>
 
 <details close>
 <summary><b>📂 Problems 0901 — 1000</b> &nbsp;(Solved: 0 / 100)</summary>
@@ -316,10 +309,8 @@
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
 | Soon | Soon | Soon | Soon |
-
-
-
-<details>
+  
+</details>
 
 
 
