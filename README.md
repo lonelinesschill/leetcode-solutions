@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./.github/banner.jpg" alt="Java Logo" width="140" />
-  <h1>☕ LeetCode Solutions • Java</h1>
+  <h1>☕ LeetCode Solutions • Java • Bash • SQL</h1>
   <p>A collection of my solutions to algorithmic problems and data structure tasks from the platform <a href="https://leetcode.com">LeetCode</a>.</p>
 
   <p>
