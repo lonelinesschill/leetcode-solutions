@@ -187,5 +187,50 @@
 | **0153** | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | 🟡 Medium | [📄 0153.java](./solutions/part2/0153.java) |
 | **0154** | [Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) | 🔴 Hard | [📄 0154.java](./solutions/part2/0154.java) |
 | **0155** | [Min Stack](https://leetcode.com/problems/min-stack/) | 🟡 Medium | [📄 0155.java](./solutions/part2/0155.java) |
+| **0156** | 🔒 Premium | 🔒 | 🔒 |
+| **0157** | 🔒 Premium | 🔒 | 🔒 |
+| **0158** | 🔒 Premium | 🔒 | 🔒 |
+| **0159** | 🔒 Premium | 🔒 | 🔒 |
+| **0160** | [Intersection of Two Linked Lists](https://leetcode.com/problems/intersection-of-two-linked-lists/) | 🟢 Easy | [📄 0160.java](./solutions/part2/0160.java) |
+| **0161** | 🔒 Premium | 🔒 | 🔒 |
+| **0162** | [Find Peak Element](https://leetcode.com/problems/find-peak-element/) | 🟡 Medium | [📄 0162.java](./solutions/part2/0162.java) |
+| **0163** | 🔒 Premium | 🔒 | 🔒 |
+| **0164** | [Maximum Gap](https://leetcode.com/problems/maximum-gap/) | 🟡 Medium | [📄 0164.java](./solutions/part2/0164.java) |
+| **0165** | [Compare Version Numbers](https://leetcode.com/problems/compare-version-numbers/) | 🟡 Medium | [📄 0165.java](./solutions/part2/0165.java) |
+| **0166** | [Fraction to Recurring Decimal](https://leetcode.com/problems/fraction-to-recurring-decimal/) | 🟡 Medium | [📄 0166.java](./solutions/part2/0166.java) |
+| **0167** | [Two Sum II - Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/) | 🟡 Medium | [📄 0167.java](./solutions/part2/0167.java) |
+| **0168** | [Excel Sheet Column Title](https://leetcode.com/problems/excel-sheet-column-title/) | 🟢 Easy | [📄 0168.java](./solutions/part2/0168.java) |
+| **0169** | [Majority Element](https://leetcode.com/problems/majority-element/) | 🟢 Easy | [📄 0169.java](./solutions/part2/0169.java) |
+| **0170** | 🔒 Premium | 🔒 | 🔒 |
+| **0171** | [Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | 🟢 Easy | [📄 0171.java](./solutions/part2/0171.java) |
+| **0172** | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | 🟡 Medium | [📄 0172.java](./solutions/part2/0172.java) |
+| **0173** | [Binary Search Tree Iterator](https://leetcode.com/problems/binary-search-tree-iterator/) | 🟡 Medium | [📄 0173.java](./solutions/part2/0173.java) |
+| **0174** | [Dungeon Game](https://leetcode.com/problems/dungeon-game/) | 🔴 Hard | [📄 0174.java](./solutions/part2/0174.java) |
+| **0175** | [Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | 🟢 Easy | [📄 0175.java](./solutions/part2/0175.java) |
+| **0176** | [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/) | 🟡 Medium | [📄 0176.java](./solutions/part2/0176.java) |
+| **0177** | [Nth Highest Salary](https://leetcode.com/problems/nth-highest-salary/) | 🟡 Medium | [📄 0177.java](./solutions/part2/0177.java) |
+| **0178** | [Rank Scores](https://leetcode.com/problems/rank-scores/) | 🟡 Medium | [📄 0178.java](./solutions/part2/0178.java) |
+| **0179** | [Largest Number](https://leetcode.com/problems/largest-number/) | 🟡 Medium | [📄 0179.java](./solutions/part2/0179.java) |
+| **0180** | [Consecutive Numbers](https://leetcode.com/problems/consecutive-numbers/) | 🟡 Medium | [📄 0180.java](./solutions/part2/0180.java) |
+| **0181** | [Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | 🟢 Easy | [📄 0181.java](./solutions/part2/0181.java) |
+| **0182** | [Duplicate Emails](https://leetcode.com/problems/duplicate-emails/) | 🟢 Easy | [📄 0182.java](./solutions/part2/0182.java) |
+| **0183** | [Customers Who Never Order](https://leetcode.com/problems/customers-who-never-order/) | 🟢 Easy | [📄 0183.java](./solutions/part2/0183.java) |
+| **0184** | [Department Highest Salary](https://leetcode.com/problems/department-highest-salary/) | 🟡 Medium | [📄 0184.java](./solutions/part2/0184.java) |
+| **0185** | [Department Top Three Salaries](https://leetcode.com/problems/department-top-three-salaries/) | 🔴 Hard | [📄 0185.java](./solutions/part2/0185.java) |
+| **0186** | 🔒 Premium | 🔒 | 🔒 |
+| **0187** | [Repeated DNA Sequences](https://leetcode.com/problems/repeated-dna-sequences/) | 🟡 Medium | [📄 0187.java](./solutions/part2/0187.java) |
+| **0188** | [Best Time to Buy and Sell Stock IV](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv/) | 🔴 Hard | [📄 0188.java](./solutions/part2/0188.java) |
+| **0189** | [Rotate Array](https://leetcode.com/problems/rotate-array/) | 🟡 Medium | [📄 0189.java](./solutions/part2/0189.java) |
+| **0190** | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | 🟢 Easy | [📄 0190.java](./solutions/part2/0190.java) |
+| **0191** | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | 🟢 Easy | [📄 0191.java](./solutions/part2/0191.java) |
+| **0192** | [Word Frequency](https://leetcode.com/problems/word-frequency/) | 🟡 Medium | [📄 0192.java](./solutions/part2/0192.java) |
+| **0193** | [Valid Phone Numbers](https://leetcode.com/problems/valid-phone-numbers/) | 🟢 Easy | [📄 0193.java](./solutions/part2/0193.java) |
+| **0194** | [Transpose File](https://leetcode.com/problems/transpose-file/) | 🟡 Medium | [📄 0194.java](./solutions/part2/0194.java) |
+| **0195** | [Tenth Line](https://leetcode.com/problems/tenth-line/) | 🟢 Easy | [📄 0195.java](./solutions/part2/0195.java) |
+| **0196** | [Delete Duplicate Emails](https://leetcode.com/problems/delete-duplicate-emails/) | 🟢 Easy | [📄 0196.java](./solutions/part2/0196.java) |
+| **0197** | [Rising Temperature](https://leetcode.com/problems/rising-temperature/) | 🟢 Easy | [📄 0197.java](./solutions/part2/0197.java) |
+| **0198** | [House Robber](https://leetcode.com/problems/house-robber/) | 🟡 Medium | [📄 0198.java](./solutions/part2/0198.java) |
+| **0199** | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | 🟡 Medium | [📄 0199.java](./solutions/part2/0199.java) |
+| **0200** | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | 🟡 Medium | [📄 0200.java](./solutions/part2/0200.java) |
 
 </details>
