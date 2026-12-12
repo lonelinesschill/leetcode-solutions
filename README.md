@@ -126,7 +126,7 @@
 
 </details>
 
-<details>
+<details close>
 <summary><b>📂 Problems 0101 — 0200</b> &nbsp;(Solved: 100 / 100)</summary>
 <br>
   
@@ -234,8 +234,8 @@
 | **0200** | [Number of Islands](https://leetcode.com/problems/number-of-islands/) | 🟡 Medium | [📄 0200.java](./solutions/part2/0200.java) |
 </details>
 
-<details>
-<summary><b>📂 Problems 0201 — 0300</b> &nbsp;(Coming Soon)</summary>
+<details close>
+<summary><b>📂 Problems 0201 — 0300</b> &nbsp;(Solved: 0 / 100)</summary>
 <br>
 
 | № | Problem | Difficulty | Solution |
@@ -244,8 +244,8 @@
 
 </details>
 
-<details>
-<summary><b>📂 Problems 0301 — 0400</b> &nbsp;(Solved: 100 / 100)</summary>
+<details close>
+<summary><b>📂 Problems 0301 — 0400</b> &nbsp;(Solved: 0 / 100)</summary>
 <br>
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
@@ -255,8 +255,8 @@
 
 <details>
 
-<details>
-<summary><b>📂 Problems 0401 — 0500</b> &nbsp;(Solved: 100 / 100)</summary>
+<details close>
+<summary><b>📂 Problems 0401 — 0500</b> &nbsp;(Solved: 0 / 100)</summary>
 <br>
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
@@ -266,8 +266,8 @@
 
 <details>
 
-<details>
-<summary><b>📂 Problems 0501 — 0600</b> &nbsp;(Solved: 100 / 100)</summary>
+<details close>
+<summary><b>📂 Problems 0501 — 0600</b> &nbsp;(Solved: 0 / 100)</summary>
 <br>
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
@@ -277,8 +277,8 @@
 
 <details>
 
-<details>
-<summary><b>📂 Problems 0601 — 0700</b> &nbsp;(Solved: 100 / 100)</summary>
+<details close>
+<summary><b>📂 Problems 0601 — 0700</b> &nbsp;(Solved: 0 / 100)</summary>
 <br>
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
@@ -288,8 +288,8 @@
 
 <details>
 
-<details>
-<summary><b>📂 Problems 0701 — 0800</b> &nbsp;(Solved: 100 / 100)</summary>
+<details close>
+<summary><b>📂 Problems 0701 — 0800</b> &nbsp;(Solved: 0 / 100)</summary>
 <br>
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
@@ -299,8 +299,8 @@
 
 <details>
 
-<details>
-<summary><b>📂 Problems 0801 — 0900</b> &nbsp;(Solved: 100 / 100)</summary>
+<details close>
+<summary><b>📂 Problems 0801 — 0900</b> &nbsp;(Solved: 0 / 100)</summary>
 <br>
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
@@ -310,8 +310,8 @@
 
 <details>
 
-<details>
-<summary><b>📂 Problems 0901 — 1000</b> &nbsp;(Solved: 100 / 100)</summary>
+<details close>
+<summary><b>📂 Problems 0901 — 1000</b> &nbsp;(Solved: 0 / 100)</summary>
 <br>
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
