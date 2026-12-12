@@ -620,7 +620,7 @@
 </details>
 
 <details close>
-<summary><b>📂 Problems 4001 — 4138</b> &nbsp;(Solved: 0 / 100)</summary>
+<summary><b>📂 Problems 4001 — 4138</b> &nbsp;(Solved: 0 / 138)</summary>
 <br>
 
 | № | Problem | Difficulty | Solution |
