@@ -160,5 +160,32 @@
 | **0126** | [Word Ladder II](https://leetcode.com/problems/word-ladder-ii/) | 🔴 Hard | [📄 0126.java](./solutions/part2/0126.java) |
 | **0127** | [Word Ladder](https://leetcode.com/problems/word-ladder/) | 🔴 Hard | [📄 0127.java](./solutions/part2/0127.java) |
 | **0128** | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/) | 🟡 Medium | [📄 0128.java](./solutions/part2/0128.java) |
+| **0129** | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers/description/) | 🟡 Medium | [📄 0129.java](./solutions/part2/0129.java) |
+| **0130** | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/) | 🟡 Medium | [📄 0130.java](./solutions/part2/0130.java) |
+| **0131** | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) | 🟡 Medium | [📄 0131.java](./solutions/part2/0131.java) |
+| **0132** | [Palindrome Partitioning II](https://leetcode.com/problems/palindrome-partitioning-ii/) | 🔴 Hard | [📄 0132.java](./solutions/part2/0132.java) |
+| **0133** | [Clone Graph](https://leetcode.com/problems/clone-graph/) | 🟡 Medium | [📄 0133.java](./solutions/part2/0133.java) |
+| **0134** | [Gas Station](https://leetcode.com/problems/gas-station/) | 🟡 Medium | [📄 0134.java](./solutions/part2/0134.java) |
+| **0135** | [Candy](https://leetcode.com/problems/candy/) | 🔴 Hard  | [📄 0135.java](./solutions/part2/0135.java) |
+| **0136** | [Single Number](https://leetcode.com/problems/single-number/) | 🟢 Easy | [📄 0136.java](./solutions/part2/0136.java) |
+| **0137** | [Single Number II](https://leetcode.com/problems/single-number-ii/) | 🟡 Medium | [📄 0137.java](./solutions/part2/0137.java) |
+| **0138** | [Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/) | 🟡 Medium | [📄 0138.java](./solutions/part2/0138.java) |
+| **0139** | [Word Break](https://leetcode.com/problems/word-break/) | 🟡 Medium | [📄 0139.java](./solutions/part2/0139.java) |
+| **0140** | [Word Break II](https://leetcode.com/problems/word-break-ii/) |  🔴 Hard | [📄 0140.java](./solutions/part2/0140.java) |
+| **0141** | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/) | 🟢 Easy | [📄 0141.java](./solutions/part2/0141.java) |
+| **0142** | [Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/) | 🟡 Medium | [📄 0142.java](./solutions/part2/0142.java) |
+| **0143** | [Reorder List](https://leetcode.com/problems/reorder-list/) | 🟡 Medium | [📄 0143.java](./solutions/part2/0143.java) |
+| **0144** | [Binary Tree Preorder Traversal](https://leetcode.com/problems/binary-tree-preorder-traversal/) | 🟢 Easy | [📄 0144.java](./solutions/part2/0144.java) |
+| **0145** | [Binary Tree Postorder Traversal](https://leetcode.com/problems/binary-tree-postorder-traversal/) | 🟢 Easy | [📄 0145.java](./solutions/part2/0145.java) |
+| **0146** | [LRU Cache](https://leetcode.com/problems/lru-cache/) | 🟡 Medium | [📄 0146.java](./solutions/part2/0146.java) |
+| **0147** | [Insertion Sort List](https://leetcode.com/problems/insertion-sort-list/) | 🟡 Medium | [📄 0147.java](./solutions/part2/0147.java) |
+| **0148** | [Sort List](https://leetcode.com/problems/sort-list/) | 🟡 Medium | [📄 0148.java](./solutions/part2/0148.java) |
+| **0149** | [Max Points on a Line](https://leetcode.com/problems/max-points-on-a-line/) | 🔴 Hard | [📄 0149.java](./solutions/part2/0149.java) |
+| **0150** | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/) | 🟡 Medium | [📄 0150.java](./solutions/part2/0150.java) |
+| **0151** | [Reverse Words in a String](https://leetcode.com/problems/reverse-words-in-a-string/) | 🟡 Medium | [📄 0151.java](./solutions/part2/0151.java) |
+| **0152** | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/) | 🟡 Medium | [📄 0152.java](./solutions/part2/0152.java) |
+| **0153** | [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | 🟡 Medium | [📄 0153.java](./solutions/part2/0153.java) |
+| **0154** | [Find Minimum in Rotated Sorted Array II](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array-ii/) | 🔴 Hard | [📄 0154.java](./solutions/part2/0154.java) |
+| **0155** | [Min Stack](https://leetcode.com/problems/min-stack/) | 🟡 Medium | [📄 0155.java](./solutions/part2/0155.java) |
 
 </details>
