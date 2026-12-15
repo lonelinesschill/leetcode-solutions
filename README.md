@@ -238,9 +238,108 @@
 <summary><b>📂 Problems 0201 — 0300</b> &nbsp;(Solved: 0 / 100)</summary>
 <br>
 
-| № | Problem | Difficulty | Solution |
-| :-: | :--- | :---: | :---: |
-| Soon | Soon | Soon | Soon |
+| **№** | **Problem** | **Difficulty** | **Solution** |
+|---|---|---|---|
+| **0201** | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range/) | 🟡 Medium | [📄 0201.java](./solutions/part3/0201.java) |
+| **0202** | [Happy Number](https://leetcode.com/problems/happy-number/) | 🟢 Easy | [📄 0202.java](./solutions/part3/0202.java) |
+| **0203** | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | 🟢 Easy | [📄 0203.java](./solutions/part3/0203.java) |
+| **0204** | [Count Primes](https://leetcode.com/problems/count-primes/) | 🟡 Medium | [📄 0204.java](./solutions/part3/0204.java) |
+| **0205** | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | 🟢 Easy | [📄 0205.java](./solutions/part3/0205.java) |
+| **0206** | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/) | 🟢 Easy | [📄 0206.java](./solutions/part3/0206.java) |
+| **0207** | [Course Schedule](https://leetcode.com/problems/course-schedule/) | 🟡 Medium | [📄 0207.java](./solutions/part3/0207.java) |
+| **0208** | [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/) | 🟡 Medium | [📄 0208.java](./solutions/part3/0208.java) |
+| **0209** | [Minimum Size Subarray Sum](https://leetcode.com/problems/minimum-size-subarray-sum/) | 🟡 Medium | [📄 0209.java](./solutions/part3/0209.java) |
+| **0210** | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | 🟡 Medium | [📄 0210.java](./solutions/part3/0210.java) |
+| **0211** | [Design Add and Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/) | 🟡 Medium | [📄 0211.java](./solutions/part3/0211.java) |
+| **0212** | [Word Search II](https://leetcode.com/problems/word-search-ii/) | 🔴 Hard | [📄 0212.java](./solutions/part3/0212.java) |
+| **0213** | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | 🟡 Medium | [📄 0213.java](./solutions/part3/0213.java) |
+| **0214** | [Shortest Palindrome](https://leetcode.com/problems/shortest-palindrome/) | 🔴 Hard | [📄 0214.java](./solutions/part3/0214.java) |
+| **0215** | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | 🟡 Medium | [📄 0215.java](./solutions/part3/0215.java) |
+| **0216** | [Combination Sum III](https://leetcode.com/problems/combination-sum-iii/) | 🟡 Medium | [📄 0216.java](./solutions/part3/0216.java) |
+| **0217** | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | 🟢 Easy | [📄 0217.java](./solutions/part3/0217.java) |
+| **0218** | [The Skyline Problem](https://leetcode.com/problems/the-skyline-problem/) | 🔴 Hard | [📄 0218.java](./solutions/part3/0218.java) |
+| **0219** | [Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/) | 🟢 Easy | [📄 0219.java](./solutions/part3/0219.java) |
+| **0220** | [Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/) | 🔴 Hard | [📄 0220.java](./solutions/part3/0220.java) |
+| **0221** | [Maximal Square](https://leetcode.com/problems/maximal-square/) | 🟡 Medium | [📄 0221.java](./solutions/part3/0221.java) |
+| **0222** | [Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/) | 🟡 Medium | [📄 0222.java](./solutions/part3/0222.java) |
+| **0223** | [Rectangle Area](https://leetcode.com/problems/rectangle-area/) | 🟡 Medium | [📄 0223.java](./solutions/part3/0223.java) |
+| **0224** | [Basic Calculator](https://leetcode.com/problems/basic-calculator/) | 🔴 Hard | [📄 0224.java](./solutions/part3/0224.java) |
+| **0225** | [Implement Stack using Queues](https://leetcode.com/problems/implement-stack-using-queues/) | 🟢 Easy | [📄 0225.java](./solutions/part3/0225.java) |
+| **0226** | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/) | 🟢 Easy | [📄 0226.java](./solutions/part3/0226.java) |
+| **0227** | [Basic Calculator II](https://leetcode.com/problems/basic-calculator-ii/) | 🟡 Medium | [📄 0227.java](./solutions/part3/0227.java) |
+| **0228** | [Summary Ranges](https://leetcode.com/problems/summary-ranges/) | 🟢 Easy | [📄 0228.java](./solutions/part3/0228.java) |
+| **0229** | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | 🟡 Medium | [📄 0229.java](./solutions/part3/0229.java) |
+| **0230** | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | 🟡 Medium | [📄 0230.java](./solutions/part3/0230.java) |
+| **0231** | [Power of Two](https://leetcode.com/problems/power-of-two/) | 🟢 Easy | [📄 0231.java](./solutions/part3/0231.java) |
+| **0232** | [Implement Queue using Stacks](https://leetcode.com/problems/implement-queue-using-stacks/) | 🟢 Easy | [📄 0232.java](./solutions/part3/0232.java) |
+| **0233** | [Number of Digit One](https://leetcode.com/problems/number-of-digit-one/) | 🔴 Hard | [📄 0233.java](./solutions/part3/0233.java) |
+| **0234** | [Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/) | 🟢 Easy | [📄 0234.java](./solutions/part3/0234.java) |
+| **0235** | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 🟡 Medium | [📄 0235.java](./solutions/part3/0235.java) |
+| **0236** | [Lowest Common Ancestor of a Binary Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree/) | 🟡 Medium | [📄 0236.java](./solutions/part3/0236.java) |
+| **0237** | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | 🟡 Medium | [📄 0237.java](./solutions/part3/0237.java) |
+| **0238** | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | 🟡 Medium | [📄 0238.java](./solutions/part3/0238.java) |
+| **0239** | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/) | 🔴 Hard | [📄 0239.java](./solutions/part3/0239.java) |
+| **0240** | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | 🟡 Medium | [📄 0240.java](./solutions/part3/0240.java) |
+| **0241** | [Different Ways to Add Parentheses](https://leetcode.com/problems/different-ways-to-add-parentheses/) | 🟡 Medium | [📄 0241.java](./solutions/part3/0241.java) |
+| **0242** | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | [📄 0242.java](./solutions/part3/0242.java) |
+| **0243** | 🔒 Premium | 🔒 | 🔒 |
+| **0244** | 🔒 Premium | 🔒 | 🔒 |
+| **0245** | 🔒 Premium | 🔒 | 🔒 |
+| **0246** | 🔒 Premium | 🔒 | 🔒 |
+| **0247** | 🔒 Premium | 🔒 | 🔒 |
+| **0248** | 🔒 Premium | 🔒 | 🔒 |
+| **0249** | 🔒 Premium | 🔒 | 🔒 |
+| **0250** | 🔒 Premium | 🔒 | 🔒 |
+| **0251** | 🔒 Premium | 🔒 | 🔒 |
+| **0252** | 🔒 Premium | 🔒 | 🔒 |
+| **0253** | 🔒 Premium | 🔒 | 🔒 |
+| **0254** | 🔒 Premium | 🔒 | 🔒 |
+| **0255** | 🔒 Premium | 🔒 | 🔒 |
+| **0256** | 🔒 Premium | 🔒 | 🔒 |
+| **0257** | [Binary Tree Paths](https://leetcode.com/problems/binary-tree-paths/) | 🟢 Easy | [📄 0257.java](./solutions/part3/0257.java) |
+| **0258** | [Add Digits](https://leetcode.com/problems/add-digits/) | 🟢 Easy | [📄 0258.java](./solutions/part3/0258.java) |
+| **0259** | 🔒 Premium | 🔒 | 🔒 |
+| **0260** | [Single Number III](https://leetcode.com/problems/single-number-iii/) | 🟡 Medium | [📄 0260.java](./solutions/part3/0260.java) |
+| **0261** | 🔒 Premium | 🔒 | 🔒 |
+| **0262** | [Trips and Users](https://leetcode.com/problems/trips-and-users/) | 🔴 Hard | [📄 0262.sql](./solutions/part3/0262.sql) |
+| **0263** | [Ugly Number](https://leetcode.com/problems/ugly-number/) | 🟢 Easy | [📄 0263.java](./solutions/part3/0263.java) |
+| **0264** | [Ugly Number II](https://leetcode.com/problems/ugly-number-ii/) | 🟡 Medium | [📄 0264.java](./solutions/part3/0264.java) |
+| **0265** | 🔒 Premium | 🔒 | 🔒 |
+| **0266** | 🔒 Premium | 🔒 | 🔒 |
+| **0267** | 🔒 Premium | 🔒 | 🔒 |
+| **0268** | [Missing Number](https://leetcode.com/problems/missing-number/) | 🟢 Easy | [📄 0268.java](./solutions/part3/0268.java) |
+| **0269** | 🔒 Premium | 🔒 | 🔒 |
+| **0270** | 🔒 Premium | 🔒 | 🔒 |
+| **0271** | 🔒 Premium | 🔒 | 🔒 |
+| **0272** | 🔒 Premium | 🔒 | 🔒 |
+| **0273** | [Integer to English Words](https://leetcode.com/problems/integer-to-english-words/) | 🔴 Hard | [📄 0273.java](./solutions/part3/0273.java) |
+| **0274** | [H-Index](https://leetcode.com/problems/h-index/) | 🟡 Medium | [📄 0274.java](./solutions/part3/0274.java) |
+| **0275** | [H-Index II](https://leetcode.com/problems/h-index-ii/) | 🟡 Medium | [📄 0275.java](./solutions/part3/0275.java) |
+| **0276** | 🔒 Premium | 🔒 | 🔒 |
+| **0277** | 🔒 Premium | 🔒 | 🔒 |
+| **0278** | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | 🟢 Easy | [📄 0278.java](./solutions/part3/0278.java) |
+| **0279** | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | 🟡 Medium | [📄 0279.java](./solutions/part3/0279.java) |
+| **0280** | 🔒 Premium | 🔒 | 🔒 |
+| **0281** | 🔒 Premium | 🔒 | 🔒 |
+| **0282** | [Expression Add Operators](https://leetcode.com/problems/expression-add-operators/) | 🔴 Hard | [📄 0282.java](./solutions/part3/0282.java) |
+| **0283** | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | 🟢 Easy | [📄 0283.java](./solutions/part3/0283.java) |
+| **0284** | [Peeking Iterator](https://leetcode.com/problems/peeking-iterator/) | 🟡 Medium | [📄 0284.java](./solutions/part3/0284.java) |
+| **0285** | 🔒 Premium | 🔒 | 🔒 |
+| **0286** | 🔒 Premium | 🔒 | 🔒 |
+| **0287** | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/) | 🟡 Medium | [📄 0287.java](./solutions/part3/0287.java) |
+| **0288** | 🔒 Premium | 🔒 | 🔒 |
+| **0289** | [Game of Life](https://leetcode.com/problems/game-of-life/) | 🟡 Medium | [📄 0289.java](./solutions/part3/0289.java) |
+| **0290** | [Word Pattern](https://leetcode.com/problems/word-pattern/) | 🟢 Easy | [📄 0290.java](./solutions/part3/0290.java) |
+| **0291** | 🔒 Premium | 🔒 | 🔒 |
+| **0292** | [Nim Game](https://leetcode.com/problems/nim-game/) | 🟢 Easy | [📄 0292.java](./solutions/part3/0292.java) |
+| **0293** | 🔒 Premium | 🔒 | 🔒 |
+| **0294** | 🔒 Premium | 🔒 | 🔒 |
+| **0295** | [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/) | 🔴 Hard | [📄 0295.java](./solutions/part3/0295.java) |
+| **0296** | 🔒 Premium | 🔒 | 🔒 |
+| **0297** | [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/) | 🔴 Hard | [📄 0297.java](./solutions/part3/0297.java) |
+| **0298** | 🔒 Premium | 🔒 | 🔒 |
+| **0299** | [Bulls and Cows](https://leetcode.com/problems/bulls-and-cows/) | 🟡 Medium | [📄 0299.java](./solutions/part3/0299.java) |
+| **0300** | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | 🟡 Medium | [📄 0300.java](./solutions/part3/0300.java) |
 
 </details>
 
