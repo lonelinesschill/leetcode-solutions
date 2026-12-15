@@ -235,11 +235,11 @@
 </details>
 
 <details close>
-<summary><b>📂 Problems 0201 — 0300</b> &nbsp;(Solved: 0 / 100)</summary>
+<summary><b>📂 Problems 0201 — 0300</b> &nbsp;(Solved: 100 / 100)</summary>
 <br>
-
-| **№** | **Problem** | **Difficulty** | **Solution** |
-|---|---|---|---|
+  
+| № | Problem | Difficulty | Solution |
+| :-: | :--- | :---: | :---: |
 | **0201** | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range/) | 🟡 Medium | [📄 0201.java](./solutions/part3/0201.java) |
 | **0202** | [Happy Number](https://leetcode.com/problems/happy-number/) | 🟢 Easy | [📄 0202.java](./solutions/part3/0202.java) |
 | **0203** | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | 🟢 Easy | [📄 0203.java](./solutions/part3/0203.java) |
@@ -340,7 +340,6 @@
 | **0298** | 🔒 Premium | 🔒 | 🔒 |
 | **0299** | [Bulls and Cows](https://leetcode.com/problems/bulls-and-cows/) | 🟡 Medium | [📄 0299.java](./solutions/part3/0299.java) |
 | **0300** | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/) | 🟡 Medium | [📄 0300.java](./solutions/part3/0300.java) |
-
 </details>
 
 <details close>
