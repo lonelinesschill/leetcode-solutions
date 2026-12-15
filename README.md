@@ -2,12 +2,14 @@
   <img src="./.github/LeetCode_logo_black.png" alt="LeetCode Logo" width="140" />
   <h1>☕ LeetCode Solutions • Java • Bash • SQL</h1>
   <p>A collection of my solutions to algorithmic problems and data structure tasks from the platform <a href="https://leetcode.com">LeetCode</a>.</p>
+  <p>Note: Premium problems are not included in this repository because LeetCode's content is protected by copyright and subject to its Terms of Service. Only problem numbers and Premium labels are listed for these problems.</a>.</p>
 
   <p>
-    <code>🟢 Easy: 45</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 116</code> &nbsp;•&nbsp;
-    <code>🔴 Hard: 31</code> &nbsp;•&nbsp;
-    <code>🏆 Total: 192</code>
+    <code>🟢 Easy: 67</code> &nbsp;•&nbsp;
+    <code>🟡 Medium: 146</code> &nbsp;•&nbsp;
+    <code>🔴 Hard: 44</code> &nbsp;•&nbsp;
+    <code>🔒 Premium:43</code> &nbsp;•&nbsp;
+    <code>🏆 Total: 300</code>
   </p>
 
  
