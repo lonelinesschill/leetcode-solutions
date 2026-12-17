@@ -5,11 +5,11 @@
   <p>Note: Premium problems are not included in this repository because LeetCode's content is protected by copyright and subject to its <a href="https://leetcode.com/terms/">LeetCode Terms of Service</a>. Only problem numbers and Premium labels are listed for these problems</a>.</p>
 
   <p>
-    <code>🟢 Easy: 67</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 146</code> &nbsp;•&nbsp;
-    <code>🔴 Hard: 44</code> &nbsp;•&nbsp;
-    <code>🔒 Premium:43</code> &nbsp;•&nbsp;
-    <code>🏆 Total: 300</code>
+    <code>🟢 Easy: 68</code> &nbsp;•&nbsp;
+    <code>🟡 Medium: 147</code> &nbsp;•&nbsp;
+    <code>🔴 Hard: 45</code> &nbsp;•&nbsp;
+    <code>🔒 Premium:45</code> &nbsp;•&nbsp;
+    <code>🏆 Total: 305</code>
   </p>
 
  
@@ -345,13 +345,16 @@
 </details>
 
 <details close>
-<summary><b>📂 Problems 0301 — 0400</b> &nbsp;(Solved: 0 / 100)</summary>
+<summary><b>📂 Problems 0301 — 0400</b> &nbsp;(Solved: 5 / 100)</summary>
 <br>
 
 | № | Problem | Difficulty | Solution |
 | :-: | :--- | :---: | :---: |
-| Soon | Soon | Soon | Soon |
-
+| **0301** | [Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/description/) |  🔴 Hard | [📄 0301.java](./solutions/part4/0301.java) |
+| **0302** | 🔒 Premium | 🔒 | 🔒 |
+| **0303** | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | 🟢 Easy | [📄 0303.java](./solutions/part4/0303.java) |
+| **0304** | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | 🟡 Medium| [📄 0304.java](./solutions/part4/0304.java) |
+| **0302** | 🔒 Premium | 🔒 | 🔒 |
 </details>
 
 
