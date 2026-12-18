@@ -6,10 +6,10 @@
 
   <p>
     <code>🟢 Easy: 68</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 147</code> &nbsp;•&nbsp;
+    <code>🟡 Medium: 148</code> &nbsp;•&nbsp;
     <code>🔴 Hard: 45</code> &nbsp;•&nbsp;
     <code>🔒 Premium:45</code> &nbsp;•&nbsp;
-    <code>🏆 Total: 305</code>
+    <code>🏆 Total: 306</code>
   </p>
 
  
@@ -354,7 +354,8 @@
 | **0302** | 🔒 Premium | 🔒 | 🔒 |
 | **0303** | [Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/) | 🟢 Easy | [📄 0303.java](./solutions/part4/0303.java) |
 | **0304** | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | 🟡 Medium| [📄 0304.java](./solutions/part4/0304.java) |
-| **0302** | 🔒 Premium | 🔒 | 🔒 |
+| **0305** | 🔒 Premium | 🔒 | 🔒 |
+| **0306** | [Additive Number](https://leetcode.com/problems/additive-number/description/) | 🟡 Medium| [📄 0306.java](./solutions/part4/0306.java) |
 </details>
 
 
