@@ -6,10 +6,10 @@
 
   <p>
     <code>🟢 Easy: 68</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 148</code> &nbsp;•&nbsp;
+    <code>🟡 Medium: 151</code> &nbsp;•&nbsp;
     <code>🔴 Hard: 45</code> &nbsp;•&nbsp;
-    <code>🔒 Premium:45</code> &nbsp;•&nbsp;
-    <code>🏆 Total: 306</code>
+    <code>🔒 Premium:46</code> &nbsp;•&nbsp;
+    <code>🏆 Total: 310</code>
   </p>
 
  
@@ -345,7 +345,7 @@
 </details>
 
 <details close>
-<summary><b>📂 Problems 0301 — 0400</b> &nbsp;(Solved: 6 / 100)</summary>
+<summary><b>📂 Problems 0301 — 0400</b> &nbsp;(Solved: 10 / 100)</summary>
 <br>
 
 | № | Problem | Difficulty | Solution |
