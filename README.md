@@ -356,6 +356,10 @@
 | **0304** | [Range Sum Query 2D - Immutable](https://leetcode.com/problems/range-sum-query-2d-immutable/) | 🟡 Medium| [📄 0304.java](./solutions/part4/0304.java) |
 | **0305** | 🔒 Premium | 🔒 | 🔒 |
 | **0306** | [Additive Number](https://leetcode.com/problems/additive-number/description/) | 🟡 Medium| [📄 0306.java](./solutions/part4/0306.java) |
+| **0307** | [Range Sum Query - Mutable](https://leetcode.com/problems/range-sum-query-mutable/description/) | 🟡 Medium| [📄 0307.java](./solutions/part4/0307.java) |
+| **0308** | 🔒 Premium | 🔒 | 🔒 |
+| **0309** | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | 🟡 Medium| [📄 0309.java](./solutions/part4/0309.java) |
+| **0310** | [Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/) | 🟡 Medium| [📄 0310.java](./solutions/part4/0310.java) |
 </details>
 
 
