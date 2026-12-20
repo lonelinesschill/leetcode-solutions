@@ -6,10 +6,10 @@
 
   <p>
     <code>🟢 Easy: 68</code> &nbsp;•&nbsp;
-    <code>🟡 Medium: 151</code> &nbsp;•&nbsp;
-    <code>🔴 Hard: 45</code> &nbsp;•&nbsp;
-    <code>🔒 Premium:46</code> &nbsp;•&nbsp;
-    <code>🏆 Total: 310</code>
+    <code>🟡 Medium: 155</code> &nbsp;•&nbsp;
+    <code>🔴 Hard: 47</code> &nbsp;•&nbsp;
+    <code>🔒 Premium:50</code> &nbsp;•&nbsp;
+    <code>🏆 Total: 320</code>
   </p>
 
  
@@ -360,6 +360,16 @@
 | **0308** | 🔒 Premium | 🔒 | 🔒 |
 | **0309** | [Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/) | 🟡 Medium| [📄 0309.java](./solutions/part4/0309.java) |
 | **0310** | [Minimum Height Trees](https://leetcode.com/problems/minimum-height-trees/) | 🟡 Medium| [📄 0310.java](./solutions/part4/0310.java) |
+| **0311** | 🔒 Premium | 🔒 | 🔒 |
+| **0312** | [Burst Balloons](https://leetcode.com/problems/burst-balloons/) | 🔴 Hard | [📄 0312.java](./solutions/part4/0312.java) |
+| **0313** | [Super Ugly Number](https://leetcode.com/problems/super-ugly-number/description/) |  🟡 Medium | [📄 0313.java](./solutions/part4/0313.java) |
+| **0314** | 🔒 Premium | 🔒 | 🔒 |
+| **0315** | [Count of Smaller Numbers After Self](https://leetcode.com/problems/count-of-smaller-numbers-after-self/) | 🔴 Hard | [📄 0315.java](./solutions/part4/0315.java) |
+| **0316** | [Remove Duplicate Letters](https://leetcode.com/problems/remove-duplicate-letters/) | 🟡 Medium | [📄 0316.java](./solutions/part4/0316.java) |
+| **0317** | 🔒 Premium | 🔒 | 🔒 |
+| **0318** | [Maximum Product of Word Lengths](https://leetcode.com/problems/maximum-product-of-word-lengths/) | 🟡 Medium | [📄 0318.java](./solutions/part4/0318.java) |
+| **0319** | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | 🟡 Medium | [📄 0319.java](./solutions/part4/0319.java) |
+| **0320** | 🔒 Premium | 🔒 | 🔒 |
 </details>
 
 
