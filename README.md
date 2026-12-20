@@ -345,7 +345,7 @@
 </details>
 
 <details close>
-<summary><b>📂 Problems 0301 — 0400</b> &nbsp;(Solved: 10 / 100)</summary>
+<summary><b>📂 Problems 0301 — 0400</b> &nbsp;(Solved: 20 / 100)</summary>
 <br>
 
 | № | Problem | Difficulty | Solution |
